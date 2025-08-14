@@ -1,0 +1,18 @@
+{
+  "name": "reverse-string-bangla",
+  "version": "1.0.0",
+  "description": "A simple package to reverse strings, works with Bangla too!",
+  "main": "index.js",
+  "keywords": [
+    "reverse",
+    "string",
+    "bangla",
+    "utility",
+    "programmerhasan"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "ProgrammerHasan",
+  "license": "MIT"
+}
